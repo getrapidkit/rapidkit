@@ -1,16 +1,31 @@
 ## Hi there 👋
 
-<!--
-**getrapidkit/getrapidkit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/224407587?v=4" alt="RapidKit Logo" width="180"/>
+</p>
 
-Here are some ideas to get you started:
+<h1 align="center">⚡ RapidKit</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  A multi-purpose toolkit for generating and managing starter projects across <b>all major frameworks</b>.
+</p>
+
+<p align="center">
+  <a href="https://getrapidkit.com">🌐 Website</a> •
+  <a href="https://github.com/getrapidkit">📦 Repositories</a> •
+  <a href="https://getrapidkit.com/docs">📖 Documentation</a>
+</p>
+
+---
+
+## 🚀 About
+
+**RapidKit** helps developers **generate, manage, and scale starter projects** across multiple ecosystems:
+
+- 🐍 Python (FastAPI, Django, Flask)  
+- ⚡ Node.js (NestJS, Express, Next.js)  
+- 🦀 Rust (APIs & CLI apps)  
+- 🎨 Frontend (React, Vue, Tailwind)  
+- ☁️ DevOps (Docker, Kubernetes, CI/CD)  
+
+---
