@@ -12,8 +12,9 @@
 
 <p align="center">
   <a href="https://getrapidkit.com">🌐 Website</a> •
-  <a href="https://github.com/getrapidkit">📦 Repositories</a> •
+  <a href="https://github.com/getrapidkit?tab=repositories">📦 Repositories</a> •
   <a href="https://getrapidkit.com/docs">📖 Documentation</a>
+  <a href="https://github.com/getrapidkit/core">⚙ Core Engine</a>
 </p>
 
 ---
